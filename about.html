@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Descrição do Projeto | KarreiraDev Frontend</title>
+
+  <link rel="icon" href="logo.png" type="image/png" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <style>
+    * { box-sizing: border-box; margin:0; padding:0; }
+    body {
+      font-family:"Roboto",sans-serif;
+      line-height:1.6;
+      background:linear-gradient(180deg,#f4f7fa,#e9eef3);
+      color:#333;
+      padding:20px;
+      transition: background 0.4s, color 0.3s;
+    }
+
+    body.dark {
+      background: #111214;
+      color: #e6eef6;
+    }
+
+    header {
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      flex-wrap:wrap;
+      gap:12px;
+      margin-bottom:24px;
+      text-align:center;
+    }
+    header img.logo {
+      max-width:100px;
+      height:auto;
+      flex-shrink:0;
+    }
+    header h1 {
+      font-size:1.8rem;
+      font-weight:700;
+      color: inherit;
+    }
+
+    main {
+      max-width:900px;
+      margin:0 auto;
+      background: #fff;
+      border-radius:12px;
+      box-shadow:0 8px 30px rgba(2,8,23,0.08);
+      padding:20px 28px;
+      transition: background 0.4s, color 0.3s;
+    }
+
+    body.dark main {
+      background: #1a1e23;
+      box-shadow:0 8px 30px rgba(0,0,0,0.6);
+    }
+
+    h2 {
+      font-size:1.3rem;
+      color:#00a1b6;
+      margin-top:20px;
+      margin-bottom:8px;
+      display:flex;
+      align-items:center;
+      gap:8px;
+    }
+    h2 i { color:#00a1b6; }
+
+    p { margin-bottom:12px; font-size:1rem; }
+    a { color:#00a1b6; font-weight:600; text-decoration:none; }
+    a:hover { text-decoration:underline; }
+
+    ul {
+      margin-left:18px;
+      margin-bottom:14px;
+      list-style:none;
+      padding-left:0;
+    }
+    li {
+      margin-bottom:10px;
+      display:flex;
+      align-items:center;
+      gap:8px;
+      font-size:1rem;
+    }
+    li i { color:#00a1b6; }
+
+    .links-projetos {
+      margin: 16px 0;
+      text-align:center;
+    }
+    .links-projetos a {
+      margin: 0 12px;
+      padding: 8px 16px;
+      border-radius:8px;
+      background: #00a1b6;
+      color: #fff;
+      text-decoration: none;
+      font-weight:600;
+      transition: background 0.3s;
+    }
+    .links-projetos a:hover { background: #008b94; }
+
+    .theme-toggle {
+      position: fixed;
+      top: 16px;
+      right: 16px;
+      background: none;
+      border: none;
+      font-size:1.4rem;
+      cursor: pointer;
+      color: inherit;
+    }
+
+    footer {
+      text-align:center;
+      margin-top:24px;
+      font-size:0.9rem;
+    }
+
+    @media(max-width:600px){
+      header { flex-direction:column; }
+      header img.logo { max-width:80px; }
+      header h1 { font-size:1.4rem; }
+      main { padding:16px; }
+    }
+  </style>
+</head>
+<body>
+  <button class="theme-toggle" id="btn-theme-toggle" aria-label="Alternar tema">
+    <i class="fas fa-moon"></i>
+  </button>
+
+  <header>
+    <img src="logo.png" alt="KarreiraDev Frontend - Luciano Camargo" class="logo" />
+    <h1>Relógio Digital &amp; Analógico | KarreiraDev Frontend</h1>
+  </header>
+
+  <main>
+    <div class="links-projetos">
+      <a href="https://karreiradev-lucamargo.github.io/Relogio-Digital/" target="_blank">Relógio-Digital</a>
+      <a href="https://karreiradev-lucamargo.github.io/Relogio-Digital-Analogicom-com-Calendario-e-GPS/" target="_blank">Relógio-Digital-Analógico</a>
+    </div>
+
+    <h2><i class="fas fa-info-circle"></i> 📌 Descrição Geral</h2>
+    <p>
+      Este projeto apresenta um <strong>relógio digital e analógico interativo</strong>, 
+      com <strong>calendário estilizado</strong>, integração com <strong>GPS e mapa interativo</strong>, 
+      além de opções de <strong>tema claro/escuro</strong> e exportação de imagens.
+    </p>
+
+    <h2><i class="fas fa-cogs"></i> ⚙️ Funcionalidades</h2>
+    <ul>
+      <li><i class="fas fa-clock"></i> <strong>Relógio Digital:</strong> exibe hora em tempo real no formato HH:MM:SS.</li>
+      <li><i class="fas fa-stopwatch"></i> <strong>Relógio Analógico:</strong> ponteiros animados para hora, minuto e segundo.</li>
+      <li><i class="fas fa-calendar-alt"></i> <strong>Calendário:</strong> mostra dia da semana, dia, mês e ano.</li>
+      <li><i class="fas fa-map-marker-alt"></i> <strong>GPS:</strong> obtém latitude/longitude via navegador.</li>
+      <li><i class="fas fa-map"></i> <strong>Mapa (Leaflet):</strong> marcador com popup sobre a localização.</li>
+      <li><i class="fas fa-file-image"></i> <strong>Exportação PNG:</strong> salva o mapa como imagem.</li>
+      <li><i class="fas fa-adjust"></i> <strong>Tema Dark/Light:</strong> alternância e persistência de preferência.</li>
+      <li><i class="fas fa-mobile-alt"></i> <strong>Responsividade:</strong> adaptações para tela grande e pequena.</li>
+    </ul>
+
+    <h2><i class="fas fa-palette"></i> 🎨 Estética</h2>
+    <p>
+      A interface usa <strong>CSS3 moderno</strong> com gradientes suaves, botões arredondados, 
+      ícones do Font Awesome, tipografia Roboto e cores harmônicas — visando equilíbrio entre 
+      beleza e usabilidade.
+    </p>
+
+    <h2><i class="fas fa-tools"></i> 🚀 Tecnologias Utilizadas</h2>
+    <ul>
+      <li><i class="fab fa-html5"></i> <a href="https://developer.mozilla.org/pt-BR/docs/Web/Guide/HTML/HTML5" target="_blank">HTML5</a>, 
+          <a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS" target="_blank">CSS3</a>, 
+          <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript" target="_blank">JavaScript</a></li>
+      <li><i class="fas fa-icons"></i> <a href="https://fontawesome.com/" target="_blank">Font Awesome</a></li>
+      <li><i class="fas fa-font"></i> <a href="https://fonts.google.com/specimen/Roboto" target="_blank">Google Fonts (Roboto)</a></li>
+      <li><i class="fas fa-map"></i> <a href="https://leafletjs.com/" target="_blank">Leaflet.js</a></li>
+      <li><i class="fas fa-image"></i> <a href="https://html2canvas.hertzen.com/" target="_blank">html2canvas</a></li>
+    </ul>
+  </main>
+
+  <footer>
+    Desenvolvido por <strong>Luciano Camargo – KarreiraDev Frontend</strong>
+  </footer>
+
+  <script>
+    const btnTheme = document.getElementById("btn-theme-toggle");
+    const icon = btnTheme.querySelector("i");
+    function toggleTheme() {
+      document.body.classList.toggle("dark");
+      if (document.body.classList.contains("dark")) {
+        icon.className = "fas fa-sun";
+      } else {
+        icon.className = "fas fa-moon";
+      }
+    }
+    btnTheme.addEventListener("click", toggleTheme);
+
+    // manter preferência salva
+    const saved = localStorage.getItem("themeDesc");
+    if (saved === "dark") {
+      document.body.classList.add("dark");
+      icon.className = "fas fa-sun";
+    }
+    btnTheme.addEventListener("click", () => {
+      const mode = document.body.classList.contains("dark") ? "dark" : "light";
+      localStorage.setItem("themeDesc", mode);
+    });
+  </script>
+</body>
+</html>
